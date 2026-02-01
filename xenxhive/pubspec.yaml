@@ -1,0 +1,30 @@
+name: xenxhive
+description: "XENCHIVE – Smart Education Dashboard Mockup (Web Flutter UI)"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI + Chart Libraries
+  fl_chart: ^0.68.0         # For bar & donut charts
+  google_fonts: ^6.2.1      # For Plus Jakarta Sans / Poppins fonts
+  cupertino_icons: ^1.0.8   # For additional iOS icons if needed
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # You can later add assets like background images or icons here:
+  # assets:
+  #   - assets/icons/
+  #   - assets/images/
